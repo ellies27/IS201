@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Find Your Next Read</title>
+
+        <style>
+            body {
+                background-color: #E6E6FA;
+                color: #493B50;
+                font-family: Garamond, serif;
+                text-align: center;
+                margin: 30px;
+            }
+
+            h1, h2 {
+                color: #580976;
+                font-family: Georgia, serif;
+            }
+
+            .quiz-container {
+                background-color: white;
+                max-width: 650px;
+                margin: 30px auto;
+                padding: 30px;
+                border-radius: 15px;
+            }
+
+            .question {
+                text-align: left;
+                margin: 25px 0;
+            }
+
+            .question h3 {
+                color: #580976;
+                font-family: Georgia, serif;
+            }
+
+            .question p {
+                font-size: 17px;
+            }
+
+            .question label {
+                display: block;
+                margin: 12px;
+                cursor: pointer;
+            }
+
+            button {
+                background-color: #580976;
+                color: white;
+                padding: 12px 25px;
+                border: none;
+                border-radius: 8px;
+                font-family: Garamond, serif;
+                font-size: 18px;
+                cursor: pointer;
+                margin: 10px;
+            }
+
+            button:hover {
+                background-color: #80509A;
+            }
+
+            progress {
+                width: 100%;
+                height: 15px;
+                accent-color: #580976;
+            }
+
+            #result {
+                margin-top: 25px;
+                padding: 20px;
+                background-color: #F0E6F6;
+                border-radius: 10px;
+            }
+
+            a {
+                color: #580976;
+                font-size: 18px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h1>Find Your Next Read!</h1>
+        <p>Answer these questions to discover your next favorite book.</p>
+        <a href="scratch.html">Back to My Reading List</a>
+
+        <div class="quiz-container">
+
+            <h2>Book Discovery Quiz</h2>
+
+            <p>Quiz Progress</p>
+            <progress id="progress" value="0" max="5"></progress>
+
+            <form id="quiz">
+
+                <div class="question">
+                    <h3>1. You're stranded on an unfamiliar planet...</h3>
+                    <p>Your spacecraft has crashed, communication is lost, and you have no idea where you are. What's your first move?</p>
+
+                    <label><input type="radio" name="q1" value="survival" required>
+                        A. Study my surroundings and figure out how to survive.</label>
+
+                    <label><input type="radio" name="q1" value="history">
+                        B. Search for clues about the planet's history and inhabitants.</label>
+
+                    <label><input type="radio" name="q1" value="family">
+                        C. Look for other survivors and try to work together.</label>
+
+                    <label><input type="radio" name="q1" value="mystery">
+                        D. Find out who or what caused the crash.</label>
+                </div>
+
+                <div class="question">
+                    <h3>2. You discover that someone has been keeping a huge secret from you...</h3>
+                    <p>You find a box of letters that completely changes what you thought you knew about someone close to you. What do you do?</p>
+
+                    <label><input type="radio" name="q2" value="mystery" required>
+                        A. Investigate everything until I understand the truth.</label>
+
+                    <label><input type="radio" name="q2" value="forgiveness">
+                        B. Try to understand why they kept the secret.</label>
+
+                    <label><input type="radio" name="q2" value="power">
+                        C. Confront them immediately.</label>
+
+                    <label><input type="radio" name="q2" value="relationships">
+                        D. Think about how the secret changes the way I see our relationship.</label>
+                </div>
+
+                <div class="question">
+                    <h3>3. You are given the opportunity to change one thing about society...</h3>
+                    <p>You discover that the world operates under an unfair system. You have one opportunity to make a difference. What would you do?</p>
+
+                    <label><input type="radio" name="q3" value="power" required>
+                        A. Challenge the people in power and expose their corruption.</label>
+
+                    <label><input type="radio" name="q3" value="identity">
+                        B. Help people understand why the system needs to change.</label>
+
+                    <label><input type="radio" name="q3" value="worldbuilding">
+                        C. Create a completely different society.</label>
+
+                    <label><input type="radio" name="q3" value="humanity">
+                        D. Focus on helping individuals who are suffering.</label>
+                </div>
+
+                <div class="question">
+                    <h3>4. You have one year to accomplish something extraordinary...</h3>
+                    <p>You have one year to pursue something you've always wanted to do. What would you choose?</p>
+
+                    <label><input type="radio" name="q4" value="adventure" required>
+                        A. Travel somewhere completely unfamiliar and discover a new world.</label>
+
+                    <label><input type="radio" name="q4" value="identity">
+                        B. Write something meaningful that shares my experiences.</label>
+
+                    <label><input type="radio" name="q4" value="family">
+                        C. Spend time strengthening relationships with the people I love.</label>
+
+                    <label><input type="radio" name="q4" value="ambition">
+                        D. Challenge myself to accomplish something I never thought possible.</label>
+                </div>
+
+                <div class="question">
+                    <h3>5. You wake up with the chance to relive one day from your past...</h3>
+                    <p>You can revisit one moment, but you cannot change what happened. Which moment would you choose?</p>
+
+                    <label><input type="radio" name="q5" value="forgiveness" required>
+                        A. A moment with someone I wish I had spent more time with.</label>
+
+                    <label><input type="radio" name="q5" value="resilience">
+                        B. A moment when I overcame something difficult.</label>
+
+                    <label><input type="radio" name="q5" value="relationships">
+                        C. A moment when I made a decision that changed my future.</label>
+
+                    <label><input type="radio" name="q5" value="reflection">
+                        D. A moment that I wish I understood better.</label>
+                </div>
+
+                <button type="submit">Find My Book!</button>
+
+            </form>
+
+            <div id="result" style="display: none;">
+                <h2>Your Book Recommendation!</h2>
+                <h3 id="bookTitle"></h3>
+                <p id="bookAuthor"></p>
+                <p id="bookReason"></p>
+                <p id="bookStatus"></p>
+
+                <button onclick="restartQuiz()">Take Quiz Again</button>
+            </div>
+
+        </div>
+
+        <script>
+
+            // Books available for recommendations
+            const books = [
+                {
+                    title: "Night",
+                    author: "Elie Wiesel",
+                    tags: ["history", "humanity", "resilience"],
+                    status: "To Read"
+                },
+                {
+                    title: "Sense and Sensibility",
+                    author: "Jane Austen",
+                    tags: ["relationships", "forgiveness", "reflection"],
+                    status: "To Read"
+                },
+                {
+                    title: "Dune",
+                    author: "Frank Herbert",
+                    tags: ["survival", "worldbuilding", "power", "adventure"],
+                    status: "To Read"
+                },
+                {
+                    title: "Little Women",
+                    author: "Louisa May Alcott",
+                    tags: ["family", "relationships", "ambition"],
+                    status: "To Read"
+                },
+                {
+                    title: "I Know Why the Caged Bird Sings",
+                    author: "Maya Angelou",
+                    tags: ["identity", "resilience", "humanity"],
+                    status: "To Read"
+                },
+                {
+                    title: "The Bourne Series",
+                    author: "Robert Ludlum",
+                    tags: ["mystery", "adventure", "survival"],
+                    status: "To Read"
+                },
+                {
+                    title: "The Ballad of Songbirds and Snakes",
+                    author: "Suzanne Collins",
+                    tags: ["power", "mystery", "ambition"],
+                    status: "To Read"
+                },
+                {
+                    title: "For One More Day",
+                    author: "Mitch Albom",
+                    tags: ["forgiveness", "family", "reflection", "relationships"],
+                    status: "To Read"
+                }
+            ];
+
+            // Update the progress bar
+            const quiz = document.getElementById("quiz");
+
+            quiz.addEventListener("change", function() {
+                const answered = new Set(
+                    [...new FormData(quiz).keys()]
+                ).size;
+
+                document.getElementById("progress").value = answered;
+            });
+
+            // Find the best matching book
+            quiz.addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                const answers = [...new FormData(quiz).values()];
+
+                let bestBook = null;
+                let highestScore = -1;
+                let matchingTags = [];
+
+                books.forEach(function(book) {
+                    const matches = book.tags.filter(function(tag) {
+                        return answers.includes(tag);
+                    });
+
+                    const score = matches.length;
+
+                    if (score > highestScore) {
+                        highestScore = score;
+                        bestBook = book;
+                        matchingTags = matches;
+                    }
+                });
+
+                // Display the recommendation
+                document.getElementById("bookTitle").textContent =
+                    bestBook.title;
+
+                document.getElementById("bookAuthor").textContent =
+                    "By " + bestBook.author;
+
+                document.getElementById("bookReason").textContent =
+                    "This book matches " + highestScore +
+                    " of your answers! It connects with your interests in " +
+                    matchingTags.join(", ") + ".";
+
+                document.getElementById("result").style.display = "block";
+
+                quiz.style.display = "none";
+            });
+
+            // Restart the quiz
+            function restartQuiz() {
+                quiz.reset();
+                quiz.style.display = "block";
+
+                document.getElementById("result").style.display = "none";
+                document.getElementById("progress").value = 0;
+            }
+
+        </script>
+
+    </body>
+</html>

@@ -1,0 +1,64 @@
+.background{
+    background-color: #E6E6FA;
+}
+
+.image_container {
+    text-align: center;
+}
+
+.book_image{
+    width: 200px; 
+    height: 200px;
+}
+
+.heading{
+    color: #580976;
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 32px;
+}
+
+.sections{
+    text-align: center;
+    font-family: Garamond, serif;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.sections a {
+    color: #580976;
+    margin: 0 15px;
+}
+
+.reading_container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: flex-start;
+    margin: 20px;
+}
+
+.read_section,
+.toread_section {
+    width: 45%;
+    padding: 20px;
+}
+
+.listheadings{
+    color: #580976;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.booklists{
+    color: #493B50;
+    font-family: Garamond, serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.video_container {
+    text-align: center;
+    margin-top: 30px;
+}
